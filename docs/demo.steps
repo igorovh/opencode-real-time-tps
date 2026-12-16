@@ -1,0 +1,10 @@
+# The average appears with the first answer, moves while it streams and stays when the session is idle.
+type Explain the event loop in two sentences.
+key Enter
+live
+idle
+wait 1000
+type Now list 15 promise mistakes, one line each.
+key Enter
+live
+idle

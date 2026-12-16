@@ -1,0 +1,73 @@
+{
+  "name": "opencode-real-time-tps",
+  "version": "0.0.0",
+  "description": "Average tokens per second of the current model in the OpenCode V2 TUI prompt footer, updated live while it streams",
+  "type": "module",
+  "license": "MIT",
+  "author": "igorovh",
+  "homepage": "https://github.com/igorovh/opencode-real-time-tps#readme",
+  "bugs": {
+    "url": "https://github.com/igorovh/opencode-real-time-tps/issues"
+  },
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/igorovh/opencode-real-time-tps.git"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-v2",
+    "tui",
+    "tps",
+    "tokens-per-second",
+    "throughput",
+    "opentui",
+    "solidjs"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./tui": "./dist/tui.js"
+  },
+  "scripts": {
+    "compile": "bun scripts/compile.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "record": "opencode-tui-recorder record",
+    "tui": "opencode-tui-recorder tui"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.2.5",
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    },
+    "@opentui/core": {
+      "optional": true
+    },
+    "@opentui/solid": {
+      "optional": true
+    },
+    "solid-js": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.5.1",
+    "@opentui/core": "0.9.18",
+    "@opentui/solid": "0.9.18",
+    "@types/bun": "^1.3.0",
+    "@types/node": "^26.0.0",
+    "opencode-tui-recorder": "github:igorovh/opencode-tui-recorder#v0.1.0",
+    "solid-js": "1.9.21",
+    "typescript": "^7.0.0"
+  }
+}
