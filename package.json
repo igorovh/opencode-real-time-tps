@@ -1,6 +1,6 @@
 {
   "name": "opencode-real-time-tps",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Average tokens per second of the current model in the OpenCode V2 TUI prompt footer, updated live while it streams",
   "type": "module",
   "license": "MIT",
